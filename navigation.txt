@@ -1,0 +1,10 @@
+Để chuyển đến đường dẫn chứa folder PROJECTS trong Cmd (Command Prompt):
+
+1. Mở Command Prompt (Cmd) với quyền Administrator nếu cần.
+2. Chạy lệnh: cd /d "d:\PROJECT 1"
+
+Lệnh cd /d cho phép chuyển đến đường dẫn tuyệt đối và thay đổi cả drive nếu cần.
+
+Ví dụ:
+C:\Users\YourName> cd /d "d:\PROJECT 1"
+d:\PROJECT 1>
